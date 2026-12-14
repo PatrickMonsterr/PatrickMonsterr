@@ -6,7 +6,6 @@ Contact: patrykbudniok@gmail.com
 
 <img src="https://skillicons.dev/icons?i=unity,unreal,blender,cs,python" />
 
-<img width="600" src="https://github.com/PatrickMonsterr/The-Dockyard-Case/raw/main/docs/screenshots/office.jpg" />
 
 <sub>The Dockyard Case – noir escape room, Unreal Engine 5</sub>
 
